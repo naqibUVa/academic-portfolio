@@ -48,7 +48,7 @@ const PROFILE = {
     { label: "Google Scholar", url: "https://scholar.google.com/citations?user=NUPZdZoAAAAJ&hl=en" },
     { label: "ORCID", url: "https://orcid.org/0000-0002-1571-8221" },
     { label: "GitHub", url: "https://github.com/naqibUVa" },
-    { label: "LinkedIn", url: "https://www.linkedin.com/in/naqib-sad-pathan" },
+    { label: "LinkedIn", url: "https://www.linkedin.com/in/naqib-sad-pathan-4b0871286/" },
     { label: "ResearchGate", url: "https://www.researchgate.net/profile/Naqib-Sad-Pathan" },
   ],
 
